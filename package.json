@@ -1,0 +1,34 @@
+{
+  "name": "film-shelf",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Кинополка — список фильмов на React и NestJS",
+  "engines": { "node": "^22.12.0 || ^24.0.0" },
+  "scripts": {
+    "start:server": "npm run build:server && node dist/server/main.js",
+    "dev:client": "vite client",
+    "build:server": "tsc -p server",
+    "build:client": "tsc -p client && vite build client",
+    "build": "npm run build:server && npm run build:client",
+    "test": "npm run build:server && node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.2.6",
+    "@nestjs/common": "^11.1.11",
+    "@nestjs/core": "^11.1.11",
+    "@nestjs/platform-express": "^11.1.11",
+    "lucide-react": "^0.544.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}
